@@ -13,12 +13,12 @@ Statistical analyses were performed using Stata version 18 (StataCorp LLC, Colle
 # Repository contents
 The repository contains scripts for:
 
-Data cleaning and preparation
-Descriptive analyses
-Construction and classification of study variables
-Conditional logistic regression analyses
-Cox proportional hazards regression analyses
-Subgroup and sensitivity analyses
+Data cleaning and preparation, 
+Descriptive analyses, 
+Construction and classification of study variables, 
+Conditional logistic regression analyses, 
+Cox proportional hazards regression analyses, 
+Subgroup and sensitivity analyses, 
 
 
 # Data availability
