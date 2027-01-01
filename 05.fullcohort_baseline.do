@@ -211,7 +211,8 @@ gen has_verif = !missing(verif_diadat_num) /*Later DIABNORR*/
 gen has_diadiadat = !missing(dia_diadat_first_num) /*Later DIABNORR*/
 tab has_datestim has_diag, missing
 * Substitute June 30 when estimated date is missing or inconsistent with diagnosis year
-replace diadat_estimat_num = date("xxxx-06-30", "YMD") if pancreasid == x
+/* Example of an individual-level correction:
+replace diadat_estimat_num = date("YYYY-06-30", "YMD") if pancreasid == [ID] */
 format diadat_estimat_num %d
 tab has_diadiadat has_verif if order==1 & lopnr!=.
 
