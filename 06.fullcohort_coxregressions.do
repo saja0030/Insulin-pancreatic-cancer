@@ -23,7 +23,6 @@ summ fu_time_tv
 sum fu_time_tv, d
 
 * Exclude one control with a death date before participation
-drop if pancreasid==x
 * Exclude intervals with negative follow-up time
 drop if fu_time_tv<0
 
